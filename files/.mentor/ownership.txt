@@ -1,0 +1,21 @@
+# Files that only the learner may write. Claude is blocked from editing them.
+# Rules are read top to bottom and the LAST match wins. "!" makes an exception.
+# Loosen this on purpose, by hand, and not at 1 a.m. when you are stuck.
+
+**/src/main/**
+!**/src/main/**/dto/**
+!**/src/main/**/config/**
+!**/src/main/resources/**
+**/db/migration/**
+
+# Your thinking, in your own words
+docs/decisions/**
+docs/measurements/**
+
+# The rules themselves
+.mentor/ownership.txt
+.mentor/rubric.md
+.claude/hooks/**
+.claude/settings.json
+.claude/settings.local.json
+.githooks/**
